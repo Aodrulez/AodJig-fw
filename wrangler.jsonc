@@ -1,0 +1,13 @@
+{
+  // Serves the folder files/ as it is. There is no script.
+  "name": "aodjig-fw",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./files",
+    "html_handling": "none",
+    "not_found_handling": "none"
+  },
+  "routes": [{ "pattern": "aodjig-fw.aodrulez.com", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
+}
